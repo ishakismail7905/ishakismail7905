@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/header-narrow.svg" />
-  <img src="./assets/header.svg" width="100%" alt="Ishak Ismail, cybersecurity student in Kuala Lumpur. Bachelor's in Cybersecurity, Diploma in Computer Science. Fedora Linux every day. Web systems in Laravel and TypeScript." />
+  <img src="./assets/header.svg" width="100%" alt="Ishak Ismail, cybersecurity student in Kuala Lumpur. Bachelor's in Cybersecurity, Diploma in Computer Science. Dual-boots Fedora and CachyOS. Web systems in Laravel and TypeScript." />
 </picture>
 
 ## About
