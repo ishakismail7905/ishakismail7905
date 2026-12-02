@@ -66,20 +66,15 @@ ishak@linux:~$ cat about.txt
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ishakismail7905&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9&include_all_commits=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ishakismail7905&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9" />
+<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" />
+
+<img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" />
+<img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" />
+
+<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" />
+<img src="./profile-summary-card-output/github_dark/4-productive-time.svg" width="49%" />
 
 <img src="https://streak-stats.demolab.com?user=ishakismail7905&theme=dark&hide_border=true&background=0d1117&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c" />
-
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=ishakismail7905&theme=matrix&no-frame=true&no-bg=true&margin-w=4&row=1&column=7" />
 
 </div>
 
