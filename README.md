@@ -1,105 +1,23 @@
-<div align="center">
+<img src="./assets/header.svg" width="100%" alt="Ishak Ismail, cybersecurity student in Kuala Lumpur. Bachelor's in Cybersecurity, Diploma in Computer Science. Fedora Linux every day. Web systems in Laravel and TypeScript." />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff9c,100:0d1117&height=180&section=header&text=Ishak%20Ismail&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20Student%20%E2%80%A2%20Linux%20Enthusiast%20%E2%80%A2%20Builder&descAlignY=60&descSize=16" width="100%"/>
+## About
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=%24+whoami;Cybersecurity+Bachelor+Student+%F0%9F%9B%A1%EF%B8%8F;Computer+Science+Diploma+Holder+%F0%9F%8E%93;Linux+as+my+daily+driver+%F0%9F%90%A7;I+love+building+systems+%26+websites+%F0%9F%9A%80" alt="Typing SVG" /></a>
+I study cybersecurity and build systems and websites alongside it. The current one is a SOC platform that takes in alerts from several sources and keeps each client's data apart.
 
-<img src="https://komarev.com/ghpvc/?username=ishakismail7905&label=Profile%20views&color=00ff9c&style=flat-square" alt="profile views" />
-<img src="https://img.shields.io/github/followers/ishakismail7905?label=Followers&style=flat-square&color=00ff9c" alt="followers" />
-<img src="https://img.shields.io/badge/Location-Kuala%20Lumpur%2C%20MY-00ff9c?style=flat-square" alt="location" />
+## Projects
 
-</div>
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [soc-platform](https://github.com/ishakismail7905/soc-platform) | Security operations platform for several clients: alert ingest API and file upload, per-client data scoping, audit log, two-factor and passkey sign-in | Laravel, PHP |
+| [event-ticketing](https://github.com/ishakismail7905/event-ticketing) | REST API for event tickets and venue booking, my final project for SWC3633 | JavaScript |
+| [pharmacy_delivery_app](https://github.com/ishakismail7905/pharmacy_delivery_app) | Medicine orders with delivery distance from two live APIs and a QR code for each order | PHP, MySQL |
+| [unicafe](https://github.com/ishakismail7905/unicafe) | Café orders with several items, payments, order status and a sales report | PHP, MySQL |
 
----
+## Tools I use
 
-## 👨‍💻 About Me
+<img src="https://skillicons.dev/icons?i=linux,bash,git,php,laravel,js,ts,java,mysql,html,css&perline=11" height="44" alt="Linux, Bash, Git, PHP, Laravel, JavaScript, TypeScript, Java, MySQL, HTML, CSS" />
 
-```bash
-ishak@linux:~$ cat about.txt
-```
+## GitHub activity
 
-- 🛡️ Pursuing a **Bachelor's degree in Cybersecurity**
-- 🎓 Hold a **Diploma in Computer Science**
-- 🐧 **Linux** is my main OS, and I enjoy learning how it works under the hood
-- 🔐 Always learning more about **cybersecurity**: networks, defence and security operations
-- 🌐 Love to **build systems and websites**, from backend APIs to full web apps
-- 📍 Based in **Kuala Lumpur, Malaysia**
-
----
-
-## 🧰 Tech Stack
-
-<div align="center">
-
-**Languages & Frameworks**
-
-<img src="https://skillicons.dev/icons?i=php,laravel,js,ts,java,html,css,nodejs&theme=dark" />
-
-**Databases & Tools**
-
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,bash,linux&theme=dark" />
-
-**Security & Linux (always learning)**
-
-<img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" />
-<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-<img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logoColor=white" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| 🛡️ [**soc-platform**](https://github.com/ishakismail7905/soc-platform) | Security Operations Center (SOC) platform | Laravel · PHP |
-| 🎟️ [**event-ticketing**](https://github.com/ishakismail7905/event-ticketing) | Event ticketing and venue booking RESTful API | JavaScript · REST |
-| 💊 [**pharmacy_delivery_app**](https://github.com/ishakismail7905/pharmacy_delivery_app) | Medicine order and delivery tracker with live external APIs and QR codes | PHP · MySQL · APIs |
-| ☕ [**unicafe**](https://github.com/ishakismail7905/unicafe) | Café ordering system with payments, order status and sales reports | PHP · MySQL |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" />
-
-<img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" />
-<img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" />
-
-<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" />
-<img src="./profile-summary-card-output/github_dark/4-productive-time.svg" width="49%" />
-
-<img src="https://streak-stats.demolab.com?user=ishakismail7905&theme=dark&hide_border=true&background=0d1117&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c" />
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ishakismail7905/ishakismail7905/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ishakismail7905/ishakismail7905/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/ishakismail7905/ishakismail7905/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
-</div>
-
----
-
-<div align="center">
-
-```bash
-ishak@linux:~$ echo "Stay curious. Stay secure. 🔐"
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00ff9c,100:0d1117&height=100&section=footer" width="100%"/>
-
-</div>
+<img src="./profile-summary-card-output/merko/3-stats.svg" width="49%" alt="GitHub stats for ishakismail7905" />
+<img src="./profile-summary-card-output/merko/2-most-commit-language.svg" width="49%" alt="Languages by commit for ishakismail7905" />
