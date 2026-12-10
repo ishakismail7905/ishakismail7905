@@ -12,15 +12,6 @@ I study cybersecurity and build systems and websites alongside it. The current o
 **[soc-platform](https://github.com/ishakismail7905/soc-platform)** · Laravel, PHP<br>
 Security operations platform for several clients: alert ingest API and file upload, per-client data scoping, audit log, two-factor and passkey sign-in.
 
-**[event-ticketing](https://github.com/ishakismail7905/event-ticketing)** · JavaScript<br>
-REST API for event tickets and venue booking, my final project for SWC3633.
-
-**[pharmacy_delivery_app](https://github.com/ishakismail7905/pharmacy_delivery_app)** · PHP, MySQL<br>
-Medicine orders with delivery distance from two live APIs and a QR code for each order.
-
-**[unicafe](https://github.com/ishakismail7905/unicafe)** · PHP, MySQL<br>
-Café orders with several items, payments, order status and a sales report.
-
 ## Tools I use
 
 <img src="https://skillicons.dev/icons?i=linux,bash,git,php,laravel,js,ts,java,mysql,html,css&perline=11" height="44" alt="Linux, Bash, Git, PHP, Laravel, JavaScript, TypeScript, Java, MySQL, HTML, CSS" />
